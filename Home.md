@@ -1,4 +1,5 @@
 # Welcome to the cyboze_pre_issue wiki !!
+![cybozu.png](https://user-images.githubusercontent.com/63791288/171093322-1598320f-48be-45cd-9736-aa28e094b533.png)
 
 ### サイボウズ株式会社
 - [Cybozu Tech（サイボウズの技術に関するポータルサイト）](https://tech.cybozu.io/)
