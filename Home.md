@@ -6,7 +6,7 @@
 - [サイボウズの技術（採用サイト内のコンテンツ）](https://cybozu.co.jp/company/job/recruitment/technology/)
 - [2021年のエンジニア新人研修の講義資料](https://blog.cybozu.io/entry/2021/07/20/100000)
 - [オフィスツアー動画](https://youtu.be/xRHg3FySgzY)
-- [ブログ ~モブプロ開発合宿~](https://blog.cybozu.io/entry/2019/04/03/080000)
+- [ブログ：モブプロ開発合宿](https://blog.cybozu.io/entry/2019/04/03/080000)
 
 ### インターンシップ情報
 - [サマーインターンシップ2022](https://cybozu.co.jp/company/job/recruitment/intern/)
